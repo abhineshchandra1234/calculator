@@ -107,7 +107,3 @@ enum class Symbol(val value: String) {
     PARENTHESIS("()")
 }
 
-data class Display(
-    val expression: String,
-    val result: String
-)
