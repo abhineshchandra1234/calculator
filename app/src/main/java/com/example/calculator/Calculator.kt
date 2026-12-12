@@ -301,7 +301,7 @@ fun Calculator(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "X",
+                    text = "x",
                     fontSize = 40.sp,
                     color = MaterialTheme.colorScheme.onBackground
                 )
